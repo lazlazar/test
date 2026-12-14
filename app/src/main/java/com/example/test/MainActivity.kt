@@ -1,3 +1,4 @@
+
 package com.example.xstich
 
 import android.os.Bundle
@@ -23,7 +24,7 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun MyScreen() {
     Text(
-        text = "Привет! Сегодня прекрасный день!",
+        text = "Привет из ветки feature-login!",
         fontSize = 24.sp
     )
 }
